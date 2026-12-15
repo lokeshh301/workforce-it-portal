@@ -1,0 +1,153 @@
+:root {
+  --bg-page: #1D2125;
+  --bg-surface: #22272B;
+  --bg-surface-raised: #282E33;
+  --bg-surface-overlay: #2C333A;
+  --bg-hovered: #2C333A;
+  --bg-selected: #1C2B41;
+  --border-subtle: #A6C5E229;
+  --border-bold: #738496;
+  --text-primary: #DEE4EA;
+  --text-secondary: #9FADBC;
+  --text-subtle: #8C9BAB;
+  --text-link: #579DFF;
+  --brand-primary: #579DFF;
+  --brand-primary-hover: #85B8FF;
+  --brand-text-inverse: #1D2125;
+  --status-open-bg: #1C2B41;
+  --status-open-fg: #579DFF;
+  --status-progress-bg: #332E1B;
+  --status-progress-fg: #F5CD47;
+  --status-resolved-bg: #1C3329;
+  --status-resolved-fg: #4BCE97;
+  --status-closed-bg: #2C333A;
+  --status-closed-fg: #9FADBC;
+  --danger-bg: #42221F;
+  --danger-fg: #F87168;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-page);
+}
+::-webkit-scrollbar-thumb {
+  background: #38414A;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #454F59;
+}
+
+.jsm-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: background 0.15s ease, border-color 0.15s ease;
+  font-family: inherit;
+}
+
+.jsm-btn-primary {
+  background: var(--brand-primary);
+  color: var(--brand-text-inverse);
+  font-weight: 600;
+}
+.jsm-btn-primary:hover {
+  background: var(--brand-primary-hover);
+}
+
+.jsm-btn-secondary {
+  background: var(--bg-surface-raised);
+  color: var(--text-primary);
+  border-color: var(--border-subtle);
+}
+.jsm-btn-secondary:hover {
+  background: var(--bg-hovered);
+}
+
+.jsm-btn-success {
+  background: #1C3329;
+  color: #4BCE97;
+  border-color: #216E4E;
+}
+.jsm-btn-success:hover {
+  background: #214234;
+}
+
+.jsm-btn-danger {
+  background: var(--danger-bg);
+  color: var(--danger-fg);
+  border-color: #AE2E24;
+}
+.jsm-btn-danger:hover {
+  background: #5D1F1A;
+}
+
+.jsm-input, .jsm-select, .jsm-textarea {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-size: 13px;
+  font-family: inherit;
+  outline: none;
+  width: 100%;
+}
+
+.jsm-input:focus, .jsm-select:focus, .jsm-textarea:focus {
+  border-color: var(--brand-primary);
+  box-shadow: 0 0 0 1px var(--brand-primary);
+}
+
+.jsm-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.jsm-table th {
+  text-align: left;
+  padding: 10px 12px;
+  color: var(--text-secondary);
+  font-weight: 600;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+}
+
+.jsm-table td {
+  padding: 11px 12px;
+  border-bottom: 1px solid var(--border-subtle);
+  vertical-align: middle;
+}
+
+.jsm-table tbody tr {
+  transition: background 0.12s ease;
+}
+
+.jsm-table tbody tr:hover {
+  background: var(--bg-hovered);
+}
