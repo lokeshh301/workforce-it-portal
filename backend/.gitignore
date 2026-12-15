@@ -1,0 +1,7 @@
+backend/target/
+backend/.settings/
+backend/.factorypath
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+node_modules/
