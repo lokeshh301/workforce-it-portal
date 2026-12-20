@@ -11,6 +11,10 @@ A production-grade **Multi-Tenant Enterprise Workforce & IT Service Portal** bui
 
 > **Note:** The backend is hosted on Render's free tier and spins down after ~15 minutes of inactivity. The very first login request typically takes **30–50 seconds** to wake the server up.
 
+<img width="800" height="350" alt="ScreenRecording2026-12-20214615-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/737e3282-ce40-4090-9c41-7c997298bf2a" />
+
+
+
 ### Demo Credentials
 | Role | Organization | Email | Password |
 | :--- | :--- | :--- | :--- |
