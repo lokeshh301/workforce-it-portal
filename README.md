@@ -1,5 +1,7 @@
 # Multi-Tenant Enterprise Workforce & IT Service Portal
 
+![CI Status](https://github.com/lokeshh301/workforce-it-portal/actions/workflows/ci.yml/badge.svg)
+
 A production-grade **Multi-Tenant Enterprise Workforce & IT Service Portal** built with **Java 17, Spring Boot 3, Spring Security (JWT + RBAC), Spring Data JPA, Hibernate, MySQL 8, React.js (Vite + Axios), JUnit 5, and Mockito**.
 
 ---
