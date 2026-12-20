@@ -4,6 +4,23 @@ A production-grade **Multi-Tenant Enterprise Workforce & IT Service Portal** bui
 
 ---
 
+## Live Demo & API Access
+
+* **Frontend Web App (Vercel):** `https://workforce-it-portal-frontend.vercel.app`
+* **Backend API / Swagger UI (Render):** https://workforce-it-portal.onrender.com/swagger-ui.html
+
+> **Note:** The backend is hosted on Render's free tier and spins down after ~15 minutes of inactivity. The very first login request typically takes **30–50 seconds** to wake the server up.
+
+### Demo Credentials
+| Role | Organization | Email | Password |
+| :--- | :--- | :--- | :--- |
+| **Admin** | Acme Corp | `admin@acme.com` | `Password@123` |
+| **Manager** | Acme Corp | `manager@acme.com` | `Password@123` |
+| **Employee** | Acme Corp | `employee@acme.com` | `Password@123` |
+| **Admin** | Globex Industries | `admin@globex.com` | `Password@123` |
+
+---
+
 ## Architecture Overview
 
 ```
